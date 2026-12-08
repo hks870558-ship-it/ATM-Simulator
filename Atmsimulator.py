@@ -30,3 +30,60 @@ def check_pin():
                 print("Card Blocked")
                 return False
     return False
+
+#=================================================
+#        CHECK BALANCE
+#=================================================
+
+def check_balance():
+    print("Your Current balance is:" , balance)
+
+#=================================================
+#      FUNCTION: DEPOSIT MONEY
+#=================================================
+
+def deposit():
+    global balance
+
+    try:
+        amount = float(input("Enter Deposit amount:"))
+
+        if amount > 0:
+            balance += amount
+            transaction.append("Deposit" + str(amount))
+            print("Money deposited Successfully!")
+            print("New Balance:", balance)
+
+        else:
+            print("Amount Must be Above 0.")
+
+    except ValueError:
+        print("Please Enter a valid Amount.")
+
+#=============================================
+# FUNCTION : WITHDRAW MONEY
+#=============================================
+
+def withdraw():
+    global balance
+
+    try:
+        amount = float(input("Enter Withdrawal amount:"))
+
+
+        if amount <= 0:
+            print("Amount must be above 0.")
+
+        elif amount > balance:
+            print("Insufficient Balance")
+
+        else:
+            balance -= amount
+            transaction.append("Withdraw" + str(amount))
+            print("Please correct your cash")
+            print("New Balance :", balance)
+
+    except ValueError:
+        print("Please enter a Valid Amount")
+
+        
