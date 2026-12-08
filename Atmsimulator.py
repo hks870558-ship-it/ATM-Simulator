@@ -4,7 +4,7 @@
 
 correct_pin = "1234"
 balance = 10000
-attempt = 3
+attempts = 3
 transaction = []
 
 
@@ -15,16 +15,16 @@ transaction = []
 def check_pin():
     global attempts
 
-    while attempt > 0:
+    while attempts > 0:
         pin = input("ENTER ATM PIN:")
 
         if pin == correct_pin:            
             print("\nLogin Successful")
 
         else:
-            attempt-=1
-            if attempt > 0:
-                print("Wrong PIN. Attempts left:" , attempt)
+            attempts-=1
+            if attempts > 0:
+                print("Wrong PIN. Attempts left:" , attempts)
 
             else:
                 print("Card Blocked")
