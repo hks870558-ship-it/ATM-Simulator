@@ -145,7 +145,3 @@ print("Welcome to ATM Simulator")
 
 if check_pin():
     atm_menu()
-
-
-
-        
