@@ -86,4 +86,21 @@ def withdraw():
     except ValueError:
         print("Please enter a Valid Amount")
 
+#===============================================
+#       TRANSACTION HISTORY
+# ==============================================
+
+def transaction_history():
+    print("\nTransaction History")
+
+    if len(transaction) == 0:
+        print("No Transaction Yet")
+
+    else:
+        for transactions in transaction:
+            print(transaction)
+
+            
+
+
         
