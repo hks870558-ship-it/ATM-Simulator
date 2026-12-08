@@ -204,7 +204,7 @@ while True:
             if avg > highest_avg:
                 highest_avg = avg
                 topper_name = name
-            print(f"Topper: {topper_name}")
+        print(f"Topper: {topper_name}")
     elif choice == "4" :
         print("Goodbye!")
         break
