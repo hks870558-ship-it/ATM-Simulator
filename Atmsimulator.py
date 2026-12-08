@@ -18,6 +18,10 @@ def check_pin():
     while attempts > 0:
         pin = input("ENTER ATM PIN:")
 
+        if len(pin) != 4 or not pin.isdigit():
+            print("Invalid PIN! PIN must be exactly 4 digits.")
+            continue
+
         if pin == correct_pin:            
             print("\nLogin Successful")
             return True
@@ -51,7 +55,7 @@ def deposit():
 
         if amount > 0:
             balance += amount
-            transaction.append("Deposit" + str(amount))
+            transaction.append("Deposit " + str(amount))
             print("Money deposited Successfully!")
             print("New Balance:", balance)
 
@@ -80,7 +84,7 @@ def withdraw():
 
         else:
             balance -= amount
-            transaction.append("Withdraw" + str(amount))
+            transaction.append("Withdraw " + str(amount))
             print("Please correct your cash")
             print("New Balance :", balance)
 
