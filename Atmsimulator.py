@@ -93,7 +93,7 @@ def withdraw():
 
 #===============================================
 #       TRANSACTION HISTORY
-# ==============================================
+#==============================================
 
 def transaction_history():
     print("\nTransaction History")
@@ -149,3 +149,63 @@ print("Welcome to ATM Simulator")
 
 if check_pin():
     atm_menu()
+
+#=======================================================
+#             STUDENT MARKS MANAGER
+# ======================================================
+
+students = {"Aman": [85, 90, 78], "Riya": [92, 88, 95], "Zoya": [70, 65, 80]}
+
+while True:
+    print("\n--- Students Marks Manager ---")
+    print("1. Add Student")
+    print("2. View all")
+    print("3. Show topper")
+    print("4. Exit")
+
+    choice = input("Enter your choice (1-4):")
+    if choice == "1":
+        name = input("Enter student name:")
+        if name in students:
+            print("Student already exists.")
+
+        else:
+            marks = []
+            for i in range(1,4):
+                while True:
+                    mark = float(input(f"Enter mark {i} (0-100): "))
+                    if 0 <= mark <= 100:
+                        marks.append(mark)
+                        break
+                    else:
+                        print("Invalid mark, try again.")
+            students[name] = marks
+            print(f"{name} added successfully.")
+
+    elif choice == "2":
+        for name, marks in students.item():
+            avg = round(sum(marks)/len(marks),2)
+
+            if avg >= 85:
+                grade = "A"
+            elif avg >= 70:
+                grade = "B"
+            elif avg >= 50:
+                grade = "C"
+            else:
+                grade = "F"
+            print(f"{name} {avg} {grade}")
+    elif choice == "3":
+        topper_name = ""
+        highest_avg = -1
+
+        for name, marks in students.items():
+            avg = sum(mark)/len(marks)
+            if avg > highest_avg:
+                highest_avg = avg
+                topper_name = name
+            print(f"Topper: {topper_name}")
+    elif choice == "4" :
+        print("Goodbye!")
+    else:
+        print("Invalid Choice. Please enter 1-4.")                                         
