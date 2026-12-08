@@ -179,8 +179,8 @@ while True:
                         break
                     else:
                         print("Invalid mark, try again.")
-            students[name] = marks
-            print(f"{name} added successfully.")
+        students[name] = marks
+        print(f"{name} added successfully.")
 
     elif choice == "2":
         for name, marks in students.items():
@@ -207,5 +207,6 @@ while True:
             print(f"Topper: {topper_name}")
     elif choice == "4" :
         print("Goodbye!")
+        break
     else:
         print("Invalid Choice. Please enter 1-4.")                                         
