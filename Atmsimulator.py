@@ -183,7 +183,7 @@ while True:
             print(f"{name} added successfully.")
 
     elif choice == "2":
-        for name, marks in students.item():
+        for name, marks in students.items():
             avg = round(sum(marks)/len(marks),2)
 
             if avg >= 85:
@@ -200,7 +200,7 @@ while True:
         highest_avg = -1
 
         for name, marks in students.items():
-            avg = sum(mark)/len(marks)
+            avg = sum(marks)/len(marks)
             if avg > highest_avg:
                 highest_avg = avg
                 topper_name = name
