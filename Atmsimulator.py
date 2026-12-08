@@ -114,26 +114,26 @@ def atm_menu():
         print("3. Withdraw")
         print("4. Exit")
 
-    print("=================================================")
+        print("=================================================")
 
-    choice = input("Enter your choice:")
+        choice = input("Enter your choice:")
 
-    if choice == "1":
-        check_balance()
+        if choice == "1":
+            check_balance()
 
-    elif choice == "2":
-        deposit()
+        elif choice == "2":
+            deposit()
 
-    elif choice == "3":
-        withdraw()
+        elif choice == "3":
+            withdraw()
 
-    elif choice == "4":
-        print("\nThank You!")
+        elif choice == "4":
+            print("\nThank You!")
 
-        transaction_history()
-        break
-    else:
-        print("Invalid Choice. Please try again.")
+            transaction_history()
+            break
+        else:
+            print("Invalid Choice. Please try again.")
 
 
 #===================================================
