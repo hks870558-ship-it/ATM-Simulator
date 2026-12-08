@@ -100,7 +100,51 @@ def transaction_history():
         for transactions in transaction:
             print(transaction)
 
-            
+#==========================================
+#           MAIN  ATM  MENU      
+# =========================================
+
+def atm_menu():
+    while True:
+
+        print("\n===============ATM MENU=================")   
+
+        print("1. Check Balance")
+        print("2. Deposit")  
+        print("3. Withdraw")
+        print("4. Exit")
+
+    print("=================================================")
+
+    choice = input("Enter your choice:")
+
+    if choice == "1":
+        check_balance()
+
+    elif choice == "2":
+        deposit()
+
+    elif choice == "3":
+        withdraw()
+
+    elif choice == "4":
+        print("\nThank You!")
+
+        transaction_history()
+        break
+    else:
+        print("Invalid Choice. Please try again.")
+
+
+#===================================================
+#       MAIN PROGRAM
+#===================================================
+
+print("Welcome to ATM Simulator")
+
+if check_pin():
+    atm_menu()
+
 
 
         
