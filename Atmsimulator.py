@@ -20,6 +20,7 @@ def check_pin():
 
         if pin == correct_pin:            
             print("\nLogin Successful")
+            return True
 
         else:
             attempts-=1
@@ -98,7 +99,7 @@ def transaction_history():
 
     else:
         for transactions in transaction:
-            print(transaction)
+            print(transactions)
 
 #==========================================
 #           MAIN  ATM  MENU      
